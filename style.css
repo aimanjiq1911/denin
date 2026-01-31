@@ -1,0 +1,114 @@
+/* Fail: style.css */
+
+body {
+    /* Latar belakang warna cream lembut */
+    background-color: #FFF9F0; 
+    font-family: 'Poppins', sans-serif;
+    color: #4A5D44; /* Warna teks hijau gelap matcha */
+    text-align: center;
+    padding: 50px 20px;
+    margin: 0;
+}
+
+.container {
+    max-width: 600px;
+    margin: auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 30px;
+    /* Bayang-bayang warna matcha lembut */
+    box-shadow: 0 15px 35px rgba(167, 192, 128, 0.2);
+    border: 2px solid #F7D1CD; /* Border pink nipis */
+}
+
+h1 { 
+    color: #8da070; /* Matcha yang lebih pekat */
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+p {
+    color: #6b7c5c;
+    line-height: 1.6;
+}
+
+/* Gaya Polaroid untuk Gambar Si Dia */
+.photo-frame {
+    background: white;
+    padding: 15px;
+    padding-bottom: 40px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    border-radius: 5px;
+    display: inline-block;
+    margin: 30px 0;
+    transform: rotate(-3deg);
+    border: 1px solid #eee;
+}
+
+.main-photo {
+    width: 280px;
+    height: auto;
+    border-radius: 2px;
+}
+
+.caption {
+    margin-top: 15px;
+    font-size: 1.1rem;
+    color: #D68C8C; /* Pink gelap sikit untuk teks */
+    font-weight: bold;
+}
+
+/* Butang Warna Pink */
+button {
+    background-color: #F7D1CD; /* Pink utama */
+    color: #4A5D44; /* Teks matcha pekat */
+    border: none;
+    padding: 12px 30px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    margin-top: 20px;
+    box-shadow: 0 4px 15px rgba(247, 209, 205, 0.5);
+}
+
+button:hover {
+    background-color: #A7C080; /* Tukar ke Matcha bila hover */
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(167, 192, 128, 0.4);
+}
+
+/* Garisan pemisah aesthetic */
+hr {
+    border: 0;
+    height: 1px;
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0), #F7D1CD, rgba(0, 0, 0, 0));
+    margin: 40px 0;
+}
+.reveal-text {
+    background-color: #F7D1CD; /* Warna Pink Pastel */
+    padding: 20px;
+    border-radius: 20px;
+    margin-top: 25px;
+    border: 2px dashed #A7C080; /* Border putus-putus warna Matcha */
+    animation: fadeIn 1.5s; /* Efek muncul perlahan */
+}
+
+.reveal-text h2 {
+    color: #4A5D44; /* Hijau Matcha Pekat */
+    font-family: 'Dancing Script', cursive; /* Gunakan font berangkai */
+    font-size: 1.8rem;
+}
+
+.reveal-text p {
+    color: #D68C8C; /* Pink pekat sikit */
+    font-weight: bold;
+}
+
+/* Animasi Fade In */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}

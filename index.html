@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Denin ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Hai Denin ❤️</h1>
+            <p>Seronok tau buat benda ni.</p>
+        </header>
+
+        <div class="photo-frame">
+    <img src="Denin.png.jpeg" alt="My Favorite Person" class="main-photo">
+    <div class="caption"> Comey je dia ✨</div>
+</div>
+        </section>
+
+        <section class="message">
+            <h2>Oi Denin </h2>
+            <p>"Aiman sayang Raihan Tau."</p>
+        </section>
+
+        <button onclick="surprised()">Tekan Sini!</button>
+        <p id="extra-msg" style="display:none;">I Love You Denin! 🌹</p>
+    </div>
+
+<section class="message-area">
+    <div id="secret-message" style="display:none;" class="reveal-text">
+        <h2>Aiman sayang Raihan gila tau! ❤️</h2>
+        <p>pastu Aiman rinduuu Raihan, cringe tak agak agak. ✨</p>
+    </div>
+
+    <button onclick="revealLove()">Tekan Sini, Raihan!</button>
+</section>
+
+<script>
+    function revealLove() {
+        // Paparkan teks rahsia
+        var msg = document.getElementById('secret-message');
+        msg.style.display = 'block';
+        
+        // Alert box dengan mesej peribadi
+        alert("Aiman sayang Raihan gila tau! ❤️");
+        
+        // Scroll automatik ke bawah supaya dia nampak teks tu
+        msg.scrollIntoView({ behavior: 'smooth' });
+    }
+</script>
+</body>
+</html>
